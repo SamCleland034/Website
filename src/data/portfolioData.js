@@ -4,7 +4,7 @@ export const profile = {
   location: 'New York, NY',
   availability: 'Open to Full-Time Roles · NY Metro Area',
   summary:
-    'Fordham MBA (Financial Technology, 3.94 GPA) and McGill Computer Engineering graduate building LLM-driven research pipelines, quantitative trading signals, and production full-stack software. Currently collaborating with MNNC Group × Fordham on LLM alpha signal extraction and systematic backtesting.',
+    'Building LLM-driven research pipelines, quantitative trading signals, and production full-stack software.',
   email: 'esc11@fordham.edu',
   linkedin: 'https://linkedin.com/in/samcleland34',
   github: 'https://github.com/SamCleland034',
@@ -36,14 +36,14 @@ export const focusAreas = [
     eyebrow: '01',
     title: 'Applied AI & LLM Systems',
     description:
-      'Designing production RAG pipelines, agentic workflows, structured output parsing, and multi-model evaluations across Gemini, OpenAI GPT-4o, and xAI Grok.',
+      'Designing production RAG pipelines, agentic workflows, and structured output evaluations across frontier LLMs.',
   },
   {
     key: 'fintech',
     eyebrow: '02',
     title: 'FinTech & Quantitative Research',
     description:
-      'Extracting market sentiment alpha from LLMs, engineering minute-level backtesting frameworks with Binance API data, and building risk-adjusted allocation models.',
+      'Extracting market sentiment alpha, engineering high-frequency backtesting frameworks, and building risk-adjusted allocation models.',
   },
   {
     key: 'fullstack',
