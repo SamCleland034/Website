@@ -4,10 +4,11 @@ export const profile = {
   location: 'New York, NY',
   availability: 'Open to Full-Time Roles · NY Metro Area',
   summary:
-    'Building LLM-driven research pipelines, quantitative trading signals, and production full-stack software.',
+    'Passionate about algorithmic trading—building LLM-driven research pipelines, quantitative trading signals, and production full-stack software.',
   email: 'esc11@fordham.edu',
   linkedin: 'https://linkedin.com/in/samcleland34',
   github: 'https://github.com/SamCleland034',
+  tradingPortfolio: 'https://website-xi-ashen-fw2lvzoo5w.vercel.app',
   resumeFile: '/Sam_Cleland_AI.pdf',
 };
 

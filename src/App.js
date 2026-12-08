@@ -224,6 +224,15 @@ function HomePage() {
                 >
                   <FaGithub aria-hidden="true" /> GitHub
                 </a>
+                <span className="meta-sep" aria-hidden="true">·</span>
+                <a
+                  href={profile.tradingPortfolio}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="meta-link"
+                >
+                  <FaExternalLinkAlt aria-hidden="true" /> Trading Portfolio
+                </a>
               </div>
             </div>
 
