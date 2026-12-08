@@ -70,8 +70,9 @@ function Navbar() {
 
   return (
     <header className="navbar-wrap">
+      <div className="scroll-progress" aria-hidden="true" />
       <nav className="navbar" aria-label="Primary">
-        <Link to="/" className="nav-brand" onClick={() => setMenuOpen(false)}>
+        <Link to="/" viewTransition className="nav-brand" onClick={() => setMenuOpen(false)}>
           <span className="nav-brand-name">{profile.name}</span>
           <span className="nav-brand-divider" aria-hidden="true">/</span>
           <span className="nav-brand-role">AI &amp; FinTech</span>
@@ -80,6 +81,7 @@ function Navbar() {
         <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
           <Link
             to="/projects"
+            viewTransition
             className={`nav-link ${isActive('/projects') ? 'active' : ''}`}
             onClick={() => setMenuOpen(false)}
           >

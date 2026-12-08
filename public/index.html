@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f9f9f7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0c0e12" media="(prefers-color-scheme: dark)" />
     <title>Sam Cleland — Applied AI Engineer &amp; FinTech Systems Builder</title>
@@ -36,6 +37,8 @@
       (function () {
         try {
           var saved = localStorage.getItem('theme');
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.content = saved || 'light dark';
           var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
           document.documentElement.setAttribute('data-theme', theme);
         } catch (e) {}
