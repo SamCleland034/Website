@@ -176,6 +176,7 @@ export const projects = [
     description:
       'Engineered a multi-asset trading signal using the Gemini API to classify market sentiment (bearish/neutral/bullish) into numerical scores fed into a regression model, backtested on minute-level Binance data and monitored through a real-time Next.js/TypeScript dashboard.',
     link: 'https://github.com/SamCleland034/Trading-Algorithm-UI',
+    demoLink: 'https://website-xi-ashen-fw2lvzoo5w.vercel.app/#live',
     tags: ['Python', 'Gemini API', 'Binance API', 'Next.js', 'TypeScript', 'Backtesting'],
   },
   {
