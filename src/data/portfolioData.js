@@ -15,7 +15,7 @@ export const profile = {
 export const highlights = [
   {
     label: 'MBA, Financial Technology',
-    value: 'Fordham University · 3.94 GPA',
+    value: 'Fordham University · 3.95 GPA',
   },
   {
     label: 'BEng, Computer Engineering',
@@ -62,9 +62,9 @@ export const experience = [
     organization: 'MNNC Group × Fordham',
     context: 'Quantitative AI Research',
     bullets: [
-      'Designed and executed systematic experiments to extract alpha signals from LLMs (Gemini, OpenAI GPT, xAI Grok), benchmarking model outputs as predictive signals for cryptocurrency allocation strategies.',
-      'Built end-to-end Python backtesting pipelines integrating minute-level Binance API price data with LLM-generated signals to evaluate risk-adjusted returns across multiple assets.',
-      'Iterated on prompt engineering and structured output parsing to reliably extract tradable signals from model responses at scale.',
+      'Benchmarked frontier LLMs (Gemini, GPT, Grok) as predictive alpha signals for cryptocurrency allocation strategies.',
+      'Built end-to-end backtesting pipelines on minute-level Binance data to evaluate risk-adjusted returns across multiple assets.',
+      'Refined prompt engineering and structured output parsing to reliably extract tradable signals at scale.',
     ],
   },
   {
@@ -73,9 +73,9 @@ export const experience = [
     organization: 'Trinity Group International',
     context: 'Amazon & Walmart E-Commerce',
     bullets: [
-      'Built automated research pipelines to evaluate product listings, detect buy-box shifts and new competitor entries, and surface actionable pricing and market insights.',
-      'Automated profitability audits in Python and standardized reporting across accounts, integrating external data tools (Helium 10, Keepa, Amazon Alerts) into systematic workflows.',
-      'Created scalable automation and internal tooling adopted across teams to rapidly prototype and deploy operational research infrastructure.',
+      'Built automated research pipelines to evaluate product listings, track buy-box shifts and competitor entries, and surface pricing insights.',
+      'Automated profitability audits and standardized reporting across accounts, integrating external market data tools into daily workflows.',
+      'Created internal automation tooling adopted across teams to speed up operational research.',
     ],
   },
   {
@@ -84,8 +84,8 @@ export const experience = [
     organization: 'NorthPage Inc.',
     context: 'AI Digital Marketing Platform',
     bullets: [
-      'Contributed within an R&D engineering group serving enterprise clients including IBM on a platform supporting 2,000+ concurrent users.',
-      'Completed 30+ development tasks in 4 months spanning code refactoring, frontend improvements, and regex-based data consolidation.',
+      'Worked on an R&D engineering team serving enterprise clients including IBM on a platform supporting 2,000+ concurrent users.',
+      'Shipped 30+ tasks in 4 months across code refactoring, frontend improvements, and data consolidation.',
     ],
   },
 ];
@@ -96,7 +96,7 @@ export const competitions = [
     badge: 'Production Delivery',
     title: 'United Nations Technology Sprint — UNMAS / OICT',
     description:
-      'Delivered a production web application for UNMAS to replace manual Excel-based procedures; led SharePoint List architecture design, PowerApps report integration, and a Power BI dashboard for annual UN website publication.',
+      'Delivered a production web app for UNMAS to replace manual Excel workflows, including SharePoint architecture, PowerApps integration, and a Power BI dashboard for annual UN publication.',
     tags: ['SharePoint', 'PowerApps', 'Power BI', 'Architecture'],
   },
   {
@@ -104,7 +104,7 @@ export const competitions = [
     badge: '2nd of 10 Teams',
     title: 'Fordham / Deloitte March Madness Data Competition',
     description:
-      'Built a TensorFlow Siamese Neural Network to predict NCAA tournament win probabilities by enriching tournament history with external college basketball stats and campus altitude features.',
+      'Built a Siamese Neural Network to predict NCAA tournament win probabilities using historical bracket data, team stats, and campus altitude.',
     tags: ['Python', 'TensorFlow', 'Siamese NN', 'Feature Engineering'],
     link: 'https://github.com/SamCleland034/March-Madness',
   },
@@ -115,7 +115,7 @@ export const education = [
     period: 'Aug 2024 – May 2026',
     school: 'Fordham University, Gabelli School of Business',
     degree: 'MBA, Financial Technology',
-    meta: 'GPA: 3.94',
+    meta: 'GPA: 3.95',
     highlights: [
       'Graduate Research Assistant: Built an image-processing pipeline using Multimodal LLMs and CNNs for facial feature extraction.',
       'VP of Tech & Research, Fordham GSB AI Society: Managed the club website and developed technical AI workshops and events.',
@@ -174,7 +174,7 @@ export const projects = [
     featured: true,
     outcome: 'Backtested Jan 2023–Sep 2025 · Minute-Level Data',
     description:
-      'Engineered a multi-asset trading signal using the Gemini API to classify market sentiment (bearish/neutral/bullish) into numerical scores fed into a regression model, backtested on minute-level Binance data and monitored through a real-time Next.js/TypeScript dashboard.',
+      'Multi-asset trading signal that classifies market sentiment into numerical scores for a regression model, backtested on minute-level Binance data with a real-time dashboard.',
     link: 'https://github.com/SamCleland034/Trading-Algorithm-UI',
     demoLink: 'https://website-xi-ashen-fw2lvzoo5w.vercel.app/#live',
     tags: ['Python', 'Gemini API', 'Binance API', 'Next.js', 'TypeScript', 'Backtesting'],
@@ -187,7 +187,7 @@ export const projects = [
     featured: true,
     outcome: 'Live App · Google Calendar Integration',
     description:
-      'Built a full-stack Retrieval-Augmented Generation platform (React, FastAPI, ChromaDB) powered by GPT-4o and Gemini to automate personalized 7-day meal plans with Google Calendar integration, deployed on Vercel.',
+      'Full-stack RAG platform that generates personalized 7-day meal plans and syncs them directly to Google Calendar.',
     link: 'https://github.com/SamCleland034/NourishAI',
     demoLink: 'https://nourish-ai-nu.vercel.app',
     tags: ['Python', 'FastAPI', 'React', 'ChromaDB', 'GPT-4o', 'Gemini', 'RAG', 'Vercel'],
@@ -200,7 +200,7 @@ export const projects = [
     featured: true,
     outcome: 'Live App · Riot Developer API',
     description:
-      'Built a League of Legends match performance analyzer combining the Riot Developer API with Gemini to evaluate game telemetry, surface recurring play patterns, and generate actionable coaching recommendations.',
+      'League of Legends match analyzer that evaluates game telemetry, spots recurring play patterns, and generates coaching recommendations.',
     link: 'https://github.com/SamCleland034/lol-coach',
     demoLink: 'https://lol-ai-analyzer.vercel.app',
     tags: ['Python', 'React', 'TypeScript', 'Gemini', 'Riot API', 'Vercel'],
@@ -213,7 +213,7 @@ export const projects = [
     featured: false,
     outcome: 'UN Tech Sprint · Dec 2025',
     description:
-      'Delivered a production web application for the United Nations Mine Action Service (UNMAS/OICT) to replace manual Excel workflows; led SharePoint List architecture, PowerApps report integration, and a Power BI dashboard for annual UN publication.',
+      'Production web app for UNMAS replacing manual Excel workflows with SharePoint architecture, PowerApps integration, and a Power BI dashboard.',
     tags: ['SharePoint', 'PowerApps', 'Power BI', 'Systems Architecture'],
   },
   {
@@ -224,7 +224,7 @@ export const projects = [
     featured: false,
     outcome: '2nd of 10 Teams · Fordham / Deloitte',
     description:
-      'Developed a TensorFlow Siamese Neural Network to predict NCAA tournament win probabilities using historical bracket data enriched with external college basketball metrics and campus altitude features.',
+      'Siamese Neural Network predicting NCAA tournament win probabilities from historical bracket data, team metrics, and campus altitude.',
     link: 'https://github.com/SamCleland034/March-Madness',
     tags: ['Python', 'TensorFlow', 'Siamese NN', 'Feature Engineering'],
   },
@@ -236,7 +236,7 @@ export const projects = [
     featured: false,
     outcome: 'Automated Clause Classification',
     description:
-      'Built an automated NLP pipeline to classify legal contract clauses into low, moderate, and high risk tiers using NLTK, WordNet preprocessing, and a Bidirectional LSTM model in TensorFlow.',
+      'Automated NLP pipeline that classifies legal contract clauses into low, moderate, and high risk tiers.',
     link: 'https://github.com/SamCleland034/NLP-Contract-Risk-Analyzer',
     tags: ['Python', 'TensorFlow', 'Bi-LSTM', 'NLTK', 'NLP'],
   },
@@ -248,7 +248,7 @@ export const projects = [
     featured: false,
     outcome: 'Automated Data Extraction',
     description:
-      'Automated Python web-scraping and data-cleaning pipeline that extracts historical box office revenue and metadata from IMDB and Box Office Mojo for downstream quantitative reporting.',
+      'Automated scraping and cleaning pipeline that pulls historical box office revenue and metadata from IMDB and Box Office Mojo.',
     link: 'https://github.com/SamCleland034/IMDB-Box-Office-Mojo-Web-Scraper',
     tags: ['Python', 'Web Scraping', 'Data Analysis'],
   },
@@ -260,7 +260,7 @@ export const projects = [
     featured: false,
     outcome: 'McGill ECSE-211 Competition',
     description:
-      'Engineered Java control and localization software for an autonomous robot to navigate an obstacle course, localize accurately, and complete timed objectives in McGill University’s ECSE-211 engineering design competition.',
+      'Autonomous robot control and localization software built to navigate an obstacle course and complete timed objectives in McGill’s ECSE-211 competition.',
     link: 'https://github.com/SamCleland034/ECSE-211-Design-Team-3',
     tags: ['Java', 'Robotics', 'Embedded Systems'],
   },
