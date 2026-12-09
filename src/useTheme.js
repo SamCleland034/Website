@@ -20,7 +20,7 @@ export function useTheme() {
   const [stored, setStored] = useState(getStoredTheme);
   const [systemTheme, setSystemTheme] = useState(getSystemTheme);
 
-  const theme = stored ?? systemTheme;
+  const theme = stored ?? 'dark';
 
   useEffect(() => {
     const meta = document.querySelector('meta[name="color-scheme"]');
