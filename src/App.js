@@ -22,7 +22,6 @@ import { Reveal } from './Reveal.js';
 import { useTheme } from './useTheme.js';
 import {
   profile,
-  highlights,
   focusAreas,
   experience,
   competitions,
@@ -251,15 +250,6 @@ function HomePage() {
             </div>
           </div>
 
-          {/* ── Executive Highlights Strip ── */}
-          <div className="highlights-strip" aria-label="Key credentials">
-            {highlights.map(item => (
-              <div key={item.label} className="highlight-item">
-                <span className="highlight-label">{item.label}</span>
-                <span className="highlight-value">{item.value}</span>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
