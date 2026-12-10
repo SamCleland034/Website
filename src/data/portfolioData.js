@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Sam Cleland',
-  role: 'Applied AI Engineer & FinTech Systems Builder',
+  role: 'Software Engineer & FinTech Systems Builder',
   location: 'New York, NY',
   availability: 'Open to Full-Time Roles · NY Metro Area',
   summary:

@@ -452,7 +452,7 @@ function HomePage() {
             <span className="section-eyebrow">Contact</span>
             <h2>Open to Full-Time Opportunities</h2>
             <p>
-              Exploring Applied AI Engineering, FinTech, Quantitative Research, and Software
+              Exploring Software Engineering, AI, FinTech, and Quantitative Research
               Engineering roles in the New York Metropolitan Area.
             </p>
           </div>

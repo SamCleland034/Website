@@ -43,7 +43,7 @@ test('renders Sam Cleland portfolio hero and key sections', () => {
   render(<App />);
 
   expect(screen.getByRole('heading', { level: 1, name: /Sam Cleland/i })).toBeInTheDocument();
-  expect(screen.getByText(/Applied AI Engineer & FinTech Systems Builder/i)).toBeInTheDocument();
+  expect(screen.getByText(/Software Engineer & FinTech Systems Builder/i)).toBeInTheDocument();
   expect(screen.getByText(/Professional Background/i)).toBeInTheDocument();
   expect(screen.getByText(/Academic Foundation/i)).toBeInTheDocument();
 });
