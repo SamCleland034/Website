@@ -12,24 +12,7 @@ export const profile = {
   resumeFile: '/Sam_Cleland_AI.pdf',
 };
 
-export const highlights = [
-  {
-    label: 'MBA, Financial Technology',
-    value: 'Fordham University · 3.95 GPA',
-  },
-  {
-    label: 'BEng, Computer Engineering',
-    value: 'McGill University · Head TA',
-  },
-  {
-    label: 'AI Research Collaboration',
-    value: 'MNNC Group × Fordham',
-  },
-  {
-    label: 'Production Delivery',
-    value: 'UN Tech Sprint (UNMAS/OICT)',
-  },
-];
+
 
 export const focusAreas = [
   {
@@ -57,14 +40,24 @@ export const focusAreas = [
 
 export const experience = [
   {
-    period: '2025 – Present',
-    role: 'AI Research Collaborator',
+    period: 'Jun – Aug 2026',
+    role: 'Data Security Engineer',
+    organization: 'TKO Group',
+    context: 'Data & AI Product Services',
+    bullets: [
+      'Built a Snowflake Streamlit app that centralized access reviews across Data & AI Product Services, improving SLA visibility and quarterly campaign tracking.',
+      'Partnered with IT infrastructure to refine a Glean onboarding agent that tracks ServiceNow tickets for new hires.',
+    ],
+  },
+  {
+    period: 'Jan – Jun 2026',
+    role: 'AI Research Developer',
     organization: 'MNNC Group × Fordham',
     context: 'Quantitative AI Research',
     bullets: [
-      'Benchmarked frontier LLMs (Gemini, GPT, Grok) as predictive alpha signals for cryptocurrency allocation strategies.',
+      'Benchmarked frontier LLMs (Gemini, GPT, Grok) with agentic web-search loops as predictive alpha signals for cryptocurrency allocation strategies.',
       'Built end-to-end backtesting pipelines on minute-level Binance data to evaluate risk-adjusted returns across multiple assets.',
-      'Refined prompt engineering and structured output parsing to reliably extract tradable signals at scale.',
+      'Refined prompt engineering and structured output parsing to reliably extract tradable signals at scale while optimizing token usage.',
     ],
   },
   {
@@ -115,7 +108,7 @@ export const education = [
     period: 'Aug 2024 – May 2026',
     school: 'Fordham University, Gabelli School of Business',
     degree: 'MBA, Financial Technology',
-    meta: 'GPA: 3.95',
+    meta: 'GPA: 3.96',
     highlights: [
       'Graduate Research Assistant: Built an image-processing pipeline using Multimodal LLMs and CNNs for facial feature extraction.',
       'VP of Tech & Research, Fordham GSB AI Society: Managed the club website and developed technical AI workshops and events.',
