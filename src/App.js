@@ -19,6 +19,7 @@ import { Route, Routes, Link, useLocation, useNavigate } from 'react-router-dom'
 import Projects from './projects.js';
 import profilePic from './me.jpeg';
 import { Reveal } from './Reveal.js';
+import { HeroCanvas } from './components/HeroCanvas.js';
 import { useTheme } from './useTheme.js';
 import {
   profile,
@@ -166,6 +167,7 @@ function HomePage() {
     <main className="home-container">
       {/* ── Hero ── */}
       <section className="hero-section">
+        <HeroCanvas />
         <div className="page-shell">
           <div className="hero-grid">
             <div className="hero-copy">

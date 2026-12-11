@@ -103,6 +103,42 @@ a {
   }
 }
 
+/* ── Hero Canvas & Micro-interactions ── */
+.hero-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.focus-card,
+.project-card,
+.competition-card {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.focus-card:hover,
+.project-card:hover,
+.competition-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-md);
+}
+
 /* ── Shell & Layout ── */
 .App {
   min-height: 100vh;
